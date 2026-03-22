@@ -1,1 +1,2 @@
 "Hello from CLI!" 
+"This is a CLI feature!" 
